@@ -1,0 +1,7 @@
+<button (click)="openDialog(dialog)">ダイアログを開く</button>
+<igx-dialog #dialog
+    title="ダイアログ"
+    message="ここにメッセージ"
+    leftButtonLabel="完了"
+    (onLeftButtonSelect)="closeDialog(dialog)">
+</igx-dialog>
