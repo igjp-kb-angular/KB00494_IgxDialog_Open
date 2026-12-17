@@ -1,0 +1,7 @@
+<div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <div>
+    <button type="button" (click)="openDialog()">ダイアログを開く</button>
+  </div>
+
+  <igx-dialog title="ダイアログ" message="ここにメッセージ" leftButtonLabel="完了" (leftButtonSelect)="closeDialog()"></igx-dialog>
+</div>
